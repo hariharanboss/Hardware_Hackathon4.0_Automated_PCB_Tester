@@ -101,8 +101,14 @@ Testing bare prototype PCBs before soldering expensive components is tedious and
 - **Photos & Demo Video (`media/`):**
   - Simulation Animations: [`media/videos/flying_probe_product_video.mp4`](media/videos/flying_probe_product_video.mp4), [`media/videos/base_zlift_mechanism.mp4`](media/videos/base_zlift_mechanism.mp4)
   - 1–2 Min Hardware Demo Video: **[Demo Video — Placeholder Link](https://youtube.com/)** *(Replace with your YouTube / Drive demo link)*
-  - Hardware Photos & Team Photo ([`media/photos/`](media/photos/)):
-    > *[Placeholder: Upload 4–6 hardware/progress photos + `media/photos/team_twilight_group.jpg`]*
+  - **Hardware & Team Photos (`media/photos/`):**
+    - **Team Twilight:**
+      ![Team Twilight](media/photos/team_twilight_group.jpg)
+    - **Prototype & Build Photos:**
+      ![Prototype 1](media/photos/prototype_1.jpg)
+      ![Prototype 2](media/photos/prototype_2.jpg)
+      ![Prototype 3](media/photos/prototype_3.jpg)
+      ![Prototype 4](media/photos/prototype_4.jpg)
 
 ---
 
