@@ -3,6 +3,7 @@
 **Team Name:** Twilight  
 **Project Name:** Automated PCB Tester  
 **Event:** Hardware Hackathon 4.0  
+**Live Interactive Simulation & Overview:** https://flying-probe-pcb-tester.vercel.app/
 
 ---
 
@@ -98,7 +99,8 @@ Testing bare prototype PCBs before soldering expensive components is tedious and
   - FirmGen Chat Export: [`firmgen/`](firmgen/) *(Upload exported chat file here)*
   - FirmGen Task List Screenshots:
     > *[Placeholder: Add FirmGen task list & iteration history screenshots (`firmgen/firmgen_tasklist_1.png`, `firmgen/firmgen_tasklist_2.png`)]*
-- **Photos & Demo Video (`media/`):**
+- **Photos, Interactive Web Simulation & Demo Video (`media/`):**
+  - **Live Interactive Web Simulation:** [flying-probe-pcb-tester.vercel.app](https://flying-probe-pcb-tester.vercel.app/)
   - Simulation Animations: [`media/videos/flying_probe_product_video.mp4`](media/videos/flying_probe_product_video.mp4), [`media/videos/base_zlift_mechanism.mp4`](media/videos/base_zlift_mechanism.mp4)
   - 1–2 Min Hardware Demo Video: **[Demo Video — Placeholder Link](https://youtube.com/)** *(Replace with your YouTube / Drive demo link)*
   - **Hardware & Team Photos (`media/photos/`):**
