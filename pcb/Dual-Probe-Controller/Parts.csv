@@ -1,0 +1,23 @@
+Ref,Value,Footprint,Label
+H1,M3,MountingHole:MountingHole_3.2mm_M3,M3
+H2,M3,MountingHole:MountingHole_3.2mm_M3,M3
+H3,M3,MountingHole:MountingHole_3.2mm_M3,M3
+H4,M3,MountingHole:MountingHole_3.2mm_M3,M3
+J1,GLYPH L,Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical,GLYPH L
+J2,GLYPH R,Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical,GLYPH R
+J3,OLED,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,OLED
+J4,ULN2003 A,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,ULN2003 A
+J5,ULN2003 B,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,ULN2003 B
+J6,ELBOW A,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,ELBOW A
+J7,ELBOW B,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,ELBOW B
+J8,Z LIFT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Z LIFT
+J9,X,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,X
+J10,Y,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Y
+J16,LOGIC_5V,TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal,LOGIC_5V
+J17,MOTOR_5V,TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal,MOTOR_5V
+J18,PROBE_A,Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical,PROBE_A
+J19,PROBE_B,Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical,PROBE_B
+R6,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R_PA
+R7,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R_PB
+R8,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R_PD_A
+R9,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R_PD_B

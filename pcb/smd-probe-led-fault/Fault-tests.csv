@@ -1,0 +1,7 @@
+From,To,Good bare board,Fault bare board
+J1.1 (+),R1.1 (left),Continuity,Open
+R1.1,R1.2,Open,Continuity
+R1.2,D1.2,Continuity,Continuity
+D1.1,T2,Continuity,Continuity
+J1.2 (-),T1,Continuity,Continuity
+T1,T2,Open,Open

@@ -1,0 +1,21 @@
+Project name    Automated Probe Tester Controller - Dual Probe
+Description     GLYPH C5 carrier for two-probe continuity testing of unpowered bare boards
+Fabrication defaults supplied for quoting only
+2 layers, 120 x 90 mm, single PCB, one design, 1.6 mm green FR4, 1 oz copper, HASL, 5 boards.
+Upload only Dual-Probe-Gerbers.zip for fabrication. Check the online preview and both drill layers.
+Review DRC.txt before release. All 52 warnings concern the template silk stroke minimum.
+Confirm silk acceptance, GLYPH pinout and VBUS isolation, boot pins, and motor current before ordering.
+
+Optional assembly    Top-side through-hole parts only. Manual assembly suggested.
+Use LionCircuits-BOM.csv per board, XY.csv (KiCad mm, absolute origin, negative Y, footprint anchors),
+Orientation.pdf and Top.png. Verify pin 1 and terminal entry direction. No SMT paste stencil.
+Select exact MPNs before procurement. Verify the terminal footprint candidate TB007-508-02.
+The BOM excludes the plug-in GLYPH, OLED, external motors, drivers, probes and mounting hardware.
+Quantity 5 is a quote example only. Confirm assembly count, solder and procurement method.
+
+Firmware    Enable internal pull-downs on GPIO6 and GPIO10 in addition to the external 10k resistors.
+Both inputs idle low. For continuity testing drive one side high through its 1k resistor and read the
+other as an input. Return the driven side to input with pull-down after sampling. Never drive opposing levels.
+Verify the input high margin and probe response on a prototype. No powered DUT or external voltage.
+J18 and J19 are single-pin signal-only headers. R6/R7 series, R8/R9 signal to ground.
+J2 pins 5, 6 and 9 are now unused. EN, BAT and RESET remain intentionally open.

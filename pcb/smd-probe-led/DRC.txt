@@ -1,0 +1,10 @@
+** Drc report for smd-probe-led.kicad_pcb **
+** Created on 2026-12-17T11:18:35+0530 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

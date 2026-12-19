@@ -1,0 +1,694 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f4845b5a-c1f5-4b92-a3fd-dd76397e386f")
+	(paper "A4")
+	(title_block
+		(title "Lion Circuits MII Tempelate")
+		(date "2025-11-20")
+		(rev "V-1.0")
+		(company "Lion Circuits")
+		(comment 1 "Designed by : PCBCUPID")
+	)
+	(lib_symbols
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)))
+(text "BARE PCB   /   SMD PROBE TEST" (exclude_from_sim no)(at 20.320 22.860 0)(effects(font(size 2.8 2.8)(bold yes))(justify left))(uuid "79016a83-026c-44bc-b071-b07900acfd1c"))
+(text "40 x 30 mm     /     0603 resistor and LED     /     3 mm surface test pads" (exclude_from_sim no)(at 20.320 31.750 0)(effects(font(size 1.5 1.5))(justify left))(uuid "338b2d83-fad9-482f-a981-9d65341a036e"))
+(text "01    BATTERY TERMINAL" (exclude_from_sim no)(at 20.320 49.530 0)(effects(font(size 1.65 1.65)(bold yes))(justify left))(uuid "82ef63be-db24-412b-9620-88915881ef41"))
+(text "02    SERIES PATH" (exclude_from_sim no)(at 102.870 49.530 0)(effects(font(size 1.65 1.65)(bold yes))(justify left))(uuid "c4cef6f2-6047-435f-a04b-0418549b5dbf"))
+(text "03    PROBE PADS" (exclude_from_sim no)(at 217.170 49.530 0)(effects(font(size 1.65 1.65)(bold yes))(justify left))(uuid "96a875a9-f1c7-4e7a-ae0d-1f2e0198354c"))
+(wire(pts(xy 52.070 71.120)(xy 44.450 71.120))(stroke(width 0)(type default))(uuid "931738ef-9b7f-4379-9e5c-6717d9538802"))
+(global_label "BAT+" (shape passive)(at 44.450 71.120 180)(effects(font(size 1 1))(justify right))(uuid "6a936889-7114-4728-9953-daf4e2d247e5"))
+(wire(pts(xy 52.070 73.660)(xy 44.450 73.660))(stroke(width 0)(type default))(uuid "22aa18bb-2559-4806-8063-33722908ec9f"))
+(global_label "GND" (shape passive)(at 44.450 73.660 180)(effects(font(size 1 1))(justify right))(uuid "788c39b2-c46a-478f-b851-8447423ca732"))
+(symbol(lib_id "Connector_Generic:Conn_01x02")(at 57.150 71.120 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "fb3ba2a2-05a0-4043-9045-6d5baeaa2e76")(property "Reference" "J1" (at 57.150 64.770 0)(effects(font(size 1.15 1.15))))(property "Value" "Battery" (at 57.150 67.310 0)(effects(font(size 1.15 1.15))))(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal" (at 57.150 69.850 0)(effects(font(size 1.15 1.15))(hide yes)))(pin "1"(uuid "4dd02f31-9859-4cb6-94af-f1fc9d206ec1"))(pin "2"(uuid "9b532acc-8ec7-4283-87d9-5caeb0286b9f"))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "J1")(unit 1)))))
+(symbol(lib_id "Device:R")(at 124.460 71.120 90)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "36d0ac31-22e1-4b05-8016-fa2837eb60c1")(property "Reference" "R1" (at 124.460 66.040 90)(effects(font(size 1.15 1.15))))(property "Value" "TBD" (at 124.460 68.580 90)(effects(font(size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 124.460 71.120 90)(effects(font(size 1.15 1.15))(hide yes)))(pin "1"(uuid "a55d0a37-6d28-4995-95e3-3f0ae2b0da42"))(pin "2"(uuid "bc2bb6c1-ace8-408d-b5fd-f127ad5800d1"))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "R1")(unit 1)))))
+(symbol(lib_id "Device:LED")(at 179.070 71.120 180)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)(uuid "926788f8-7ba8-4924-a442-bce9159d518c")(property "Reference" "D1" (at 179.070 66.040 180)(effects(font(size 1.15 1.15))))(property "Value" "LED" (at 179.070 68.580 180)(effects(font(size 1.15 1.15))))(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 179.070 71.120 180)(effects(font(size 1.15 1.15))(hide yes)))(pin "1"(uuid "9e299d47-0431-47b4-a8ca-ba3860eaa161"))(pin "2"(uuid "10418f71-7e43-4f81-83a8-84f74c9fe808"))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "D1")(unit 1)))))
+(wire(pts(xy 110.490 71.120)(xy 120.650 71.120))(stroke(width 0)(type default))(uuid "e96b42c2-bdb0-46d9-b748-c77b604859f2"))
+(global_label "BAT+" (shape passive)(at 110.490 71.120 180)(effects(font(size 1 1))(justify right))(uuid "6fdeb9e5-5bc0-4f10-9f1f-2a7b6a53ca95"))
+(wire(pts(xy 128.270 71.120)(xy 138.430 71.120))(stroke(width 0)(type default))(uuid "9dd2fcf6-df81-4b6b-a3f2-4fa548d4e1d8"))
+(global_label "LED_A" (shape passive)(at 138.430 71.120 0)(effects(font(size 1 1))(justify left))(uuid "aa6da171-26df-4e65-a0b6-e126e91efd21"))
+(wire(pts(xy 165.100 71.120)(xy 175.260 71.120))(stroke(width 0)(type default))(uuid "72ae625d-8875-4c6c-98b3-94198fc67ba8"))
+(global_label "LED_A" (shape passive)(at 165.100 71.120 180)(effects(font(size 1 1))(justify right))(uuid "4936a435-66e4-46cd-9db2-923fee58ca9a"))
+(wire(pts(xy 182.880 71.120)(xy 193.040 71.120))(stroke(width 0)(type default))(uuid "86185b49-f99f-4743-962b-97359d1b7b02"))
+(global_label "T2_ISO" (shape passive)(at 193.040 71.120 0)(effects(font(size 1 1))(justify left))(uuid "403172da-cae0-4cc3-9109-c3595b698769"))
+(symbol(lib_id "Connector:TestPoint")(at 254.000 71.120 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "b64d9d4e-32ec-4419-95bc-356384dade46")(property "Reference" "T2" (at 254.000 63.500 0)(effects(font(size 1.15 1.15))))(property "Value" "T2" (at 254.000 66.040 0)(effects(font(size 1.15 1.15))))(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm" (at 254.000 68.580 0)(effects(font(size 1.15 1.15))(hide yes)))(pin "1"(uuid "45f2c2b8-7f29-47a6-b68a-23f6af6f45c5"))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "T2")(unit 1)))))
+(wire(pts(xy 238.760 71.120)(xy 254.000 71.120))(stroke(width 0)(type default))(uuid "ea9edc50-8e55-4cfc-9e84-29c6bc907b9f"))
+(global_label "T2_ISO" (shape passive)(at 238.760 71.120 180)(effects(font(size 1 1))(justify right))(uuid "36c68a13-a8fb-48e4-8f47-be6068409f7c"))
+(symbol(lib_id "Connector:TestPoint")(at 254.000 92.710 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "eff6aa5d-a807-4293-9374-72c3ceac86c9")(property "Reference" "T1" (at 254.000 85.090 0)(effects(font(size 1.15 1.15))))(property "Value" "T1" (at 254.000 87.630 0)(effects(font(size 1.15 1.15))))(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm" (at 254.000 90.170 0)(effects(font(size 1.15 1.15))(hide yes)))(pin "1"(uuid "1c45cbc6-8fb1-4f9e-90c9-2e309bd346ab"))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "T1")(unit 1)))))
+(wire(pts(xy 238.760 92.710)(xy 254.000 92.710))(stroke(width 0)(type default))(uuid "731c6040-2669-4218-9b5f-ef0a3e5768e8"))
+(global_label "GND" (shape passive)(at 238.760 92.710 180)(effects(font(size 1 1))(justify right))(uuid "1004be83-49e1-404d-92fd-1e8d9a925cdb"))
+(text "04    BARE-BOARD CONTINUITY" (exclude_from_sim no)(at 20.320 101.600 0)(effects(font(size 1.65 1.65)(bold yes))(justify left))(uuid "850c893a-f337-4c9b-a157-2859497fe410"))
+(text "Disconnect the battery. Test before fitting R1 or D1." (exclude_from_sim no)(at 20.320 113.030 0)(effects(font(size 1.35 1.35))(justify left))(uuid "880ba71d-3f71-4108-ade7-75685279a170"))
+(text "J1.1 to R1.1       /       R1.2 to D1.2 (anode)" (exclude_from_sim no)(at 20.320 120.650 0)(effects(font(size 1.35 1.35))(justify left))(uuid "206d599a-610d-4bba-bb46-cd18c9419474"))
+(text "D1.1 (cathode) to T2       /       J1.2 to T1" (exclude_from_sim no)(at 20.320 128.270 0)(effects(font(size 1.35 1.35))(justify left))(uuid "f8fac2c9-f9e8-4899-b737-fb4e14897237"))
+(text "T1 to T2 must remain open." (exclude_from_sim no)(at 20.320 135.890 0)(effects(font(size 1.35 1.35))(justify left))(uuid "ce41a815-953e-45f4-a2b0-728db8b8058b"))
+(text "05    ASSEMBLY" (exclude_from_sim no)(at 160.020 101.600 0)(effects(font(size 1.65 1.65)(bold yes))(justify left))(uuid "a38cf374-6b5f-441d-b67d-ac651962aaeb"))
+(text "R1 depends on supply voltage, LED type and current." (exclude_from_sim no)(at 160.020 113.030 0)(effects(font(size 1.3 1.3))(justify left))(uuid "941d4c6a-35ec-44dc-8a68-8deaf71252b8"))
+(text "D1 cathode faces T2. There is no on-board return." (exclude_from_sim no)(at 160.020 120.650 0)(effects(font(size 1.3 1.3))(justify left))(uuid "d4691f71-5057-43d2-8589-6a52ed9b0834"))
+(text "An external T2 to T1 link completes the LED circuit." (exclude_from_sim no)(at 160.020 128.270 0)(effects(font(size 1.3 1.3))(justify left))(uuid "660b6cde-0e01-4c2c-92f2-a1f17838f828"))
+(symbol(lib_id "Mechanical:MountingHole")(at 30.480 162.560 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "c74c268c-82c0-40eb-a017-5f9219c13b16")(property "Reference" "H1" (at 30.480 158.750 0)(effects(font(size 1.15 1.15))))(property "Value" "M3" (at 30.480 166.370 0)(effects(font(size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 30.480 173.990 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "H1")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 52.070 162.560 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "c6e1563e-97d6-4f4f-b5ab-14f190a1b715")(property "Reference" "H2" (at 52.070 158.750 0)(effects(font(size 1.15 1.15))))(property "Value" "M3" (at 52.070 166.370 0)(effects(font(size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 52.070 173.990 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "H2")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 73.660 162.560 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "9d21e125-1733-437f-961d-0215d287d321")(property "Reference" "H3" (at 73.660 158.750 0)(effects(font(size 1.15 1.15))))(property "Value" "M3" (at 73.660 166.370 0)(effects(font(size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 73.660 173.990 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "H3")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 95.250 162.560 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(dnp no)(uuid "6fac67c5-1f08-4dc6-b695-09a1780bdff5")(property "Reference" "H4" (at 95.250 158.750 0)(effects(font(size 1.15 1.15))))(property "Value" "M3" (at 95.250 166.370 0)(effects(font(size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 95.250 173.990 0)(effects(font(size 1.15 1.15))(hide yes)))(instances(project "smd-probe-led-fault"(path "/f4845b5a-c1f5-4b92-a3fd-dd76397e386f"(reference "H4")(unit 1)))))
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

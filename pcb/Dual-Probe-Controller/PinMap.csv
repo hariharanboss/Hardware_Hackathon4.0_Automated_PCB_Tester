@@ -1,0 +1,29 @@
+Signal,Connector,GPIO,GD005 top-view pin,Socket,Review
+OLED SCL,J3.3,5,1,J1.1,3V3 pull-ups
+OLED SDA,J3.4,4,2,J1.2,3V3 pull-ups
+X,J9.1,1,3,J1.3,TODO battery sense conflict
+Y,J10.1,2,4,J1.4,TODO strap MTMS
+Stepper B IN1,J5.3,3,5,J1.5,TODO strap MTDI
+PROBE_A,J18.1 via R6,6,6,J1.6,Single signal pin only. Enable GPIO internal pull-down plus external 10k
+Stepper B IN2,J5.4,7,7,J1.7,TODO strap
+Stepper B IN3,J5.5,8,8,J1.8,
+Stepper B IN4,J5.6,9,9,J1.9,
+Logic 5V,J16.1,,10,J1.10,TODO verify VBUS input
+EN,NC,,11,J1.11,
+BAT,NC,,12,J1.12,
+Reset,NC,,13,J2.16,
+3V3,J3.2,,14,J2.15,
+3V3,J3.2,,15,J2.14,
+GND,Logic,,16,J2.13,
+Z lift,J8.1,28,17,J2.12,TODO boot
+Stepper A IN4,J4.6,0,18,J2.11,TODO LED and battery sense
+PROBE_B,J19.1 via R7,10,19,J2.10,Single signal pin only. Enable GPIO internal pull-down plus external 10k
+Unused,NC,15,20,J2.9,
+Elbow B,J7.1,26,21,J2.8,TODO boot
+Elbow A,J6.1,27,22,J2.7,TODO boot
+Unused,NC,23,23,J2.6,
+Unused,NC,24,24,J2.5,
+Stepper A IN3,J4.5,25,25,J2.4,TODO strap
+Stepper A IN2,J4.4,12,26,J2.3,TODO UART RX
+Stepper A IN1,J4.3,11,27,J2.2,TODO UART TX
+GND,Logic,,28,J2.1,

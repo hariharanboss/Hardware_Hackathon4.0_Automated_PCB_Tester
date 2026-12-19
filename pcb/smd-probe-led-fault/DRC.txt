@@ -1,0 +1,32 @@
+** Drc report for smd-probe-led-fault.kicad_pcb **
+** Created on 2026-12-17T11:22:58+0530 **
+
+** Found 5 DRC violations **
+[shorting_items]: Items shorting two nets (nets BAT+ and LED_A)
+    Local override; error
+    @(100.1750 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 1.6500 mm
+    @(101.8250 mm, 62.4600 mm): Pad 2 [LED_A] of R1 on F.Cu
+[shorting_items]: Items shorting two nets (nets BAT+ and LED_A)
+    Local override; error
+    @(100.1750 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 1.6500 mm
+    @(101.8250 mm, 62.4600 mm): Track [LED_A] on F.Cu, length 5.3875 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(100.1750 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 1.6500 mm
+    @(101.8250 mm, 62.4600 mm): Pad 2 [LED_A] of R1 on F.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(95.6375 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 4.5375 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(86.6000 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 4.5375 mm
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.6000 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 4.5375 mm
+    @(95.6375 mm, 62.4600 mm): Track [BAT+] on F.Cu, length 4.5375 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **

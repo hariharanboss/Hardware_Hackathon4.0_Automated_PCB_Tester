@@ -1,0 +1,19 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J1","GLYPH L","PinSocket_1x12_P2.54mm_Vertical",109.680000,-75.000000,0.000000,top
+"J2","GLYPH R","PinSocket_1x16_P2.54mm_Vertical",130.000000,-75.000000,0.000000,top
+"J3","OLED","PinHeader_1x04_P2.54mm_Vertical",94.000000,-58.000000,90.000000,top
+"J4","ULN2003 A","PinSocket_1x06_P2.54mm_Vertical",167.000000,-66.000000,0.000000,top
+"J5","ULN2003 B","PinSocket_1x06_P2.54mm_Vertical",167.000000,-90.000000,0.000000,top
+"J6","ELBOW A","PinHeader_1x03_P2.54mm_Vertical",195.000000,-70.000000,0.000000,top
+"J7","ELBOW B","PinHeader_1x03_P2.54mm_Vertical",195.000000,-91.000000,0.000000,top
+"J8","Z LIFT","PinHeader_1x03_P2.54mm_Vertical",195.000000,-112.000000,0.000000,top
+"J9","X","PinHeader_1x02_P2.54mm_Vertical",85.000000,-79.000000,0.000000,top
+"J10","Y","PinHeader_1x02_P2.54mm_Vertical",85.000000,-91.000000,0.000000,top
+"J16","LOGIC_5V","TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal",92.000000,-132.000000,0.000000,top
+"J17","MOTOR_5V","TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal",108.000000,-132.000000,0.000000,top
+"J18","PROBE_A","PinHeader_1x01_P2.54mm_Vertical",85.000000,-103.000000,0.000000,top
+"J19","PROBE_B","PinHeader_1x01_P2.54mm_Vertical",85.000000,-113.000000,0.000000,top
+"R6","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",94.000000,-101.000000,0.000000,top
+"R7","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",94.000000,-111.000000,0.000000,top
+"R8","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",94.000000,-106.000000,0.000000,top
+"R9","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",94.000000,-116.000000,0.000000,top

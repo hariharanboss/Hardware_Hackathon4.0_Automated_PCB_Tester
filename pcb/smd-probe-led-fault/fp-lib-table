@@ -1,0 +1,7 @@
+(fp_lib_table
+  (lib (name LED_SMD)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/LED_SMD.pretty)(options "")(descr "Light emitting diodes (LED), surface mount"))
+  (lib (name MountingHole)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/MountingHole.pretty)(options "")(descr "Mechanical fasteners"))
+  (lib (name Resistor_SMD)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/Resistor_SMD.pretty)(options "")(descr "Resistor footprints, surface mount (SMD)"))
+  (lib (name TerminalBlock_CUI)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/TerminalBlock_CUI.pretty)(options "")(descr "CUI terminal blocks"))
+  (lib (name TestPoint)(type KiCad)(uri ${KICAD9_FOOTPRINT_DIR}/TestPoint.pretty)(options "")(descr "Test points, measurement points, probe connection points"))
+)

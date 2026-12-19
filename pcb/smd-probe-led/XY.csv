@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"D1","LED","LED_0603_1608Metric",108.000000,-62.460000,180.000000,top
+"J1","Battery","TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal",86.600000,-62.460000,-90.000000,top
+"R1","TBD","R_0603_1608Metric",101.000000,-62.460000,0.000000,top

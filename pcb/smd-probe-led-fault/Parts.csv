@@ -1,0 +1,10 @@
+Ref,Value,Footprint
+H1,M3,MountingHole:MountingHole_3.2mm_M3
+H2,M3,MountingHole:MountingHole_3.2mm_M3
+H3,M3,MountingHole:MountingHole_3.2mm_M3
+H4,M3,MountingHole:MountingHole_3.2mm_M3
+J1,Battery,TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal
+R1,TBD,Resistor_SMD:R_0603_1608Metric
+D1,LED,LED_SMD:LED_0603_1608Metric
+T1,T1,TestPoint:TestPoint_Pad_D3.0mm
+T2,T2,TestPoint:TestPoint_Pad_D3.0mm

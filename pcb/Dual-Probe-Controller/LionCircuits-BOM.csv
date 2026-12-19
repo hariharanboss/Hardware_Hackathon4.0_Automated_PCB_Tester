@@ -1,0 +1,19 @@
+Item Description,Manufacturer Part Number,Name,Package,Designator,Quantity
+"Female socket, 1x12, vertical 2.54 mm / GLYPH L",,GLYPH L,PinSocket_1x12_P2.54mm_Vertical,J1,1
+"Female socket, 1x16, vertical 2.54 mm / GLYPH R",,GLYPH R,PinSocket_1x16_P2.54mm_Vertical,J2,1
+"Male header, 1x04, vertical 2.54 mm / OLED",,OLED,PinHeader_1x04_P2.54mm_Vertical,J3,1
+"Female socket, 1x06, vertical 2.54 mm / ULN2003 A",,ULN2003 A,PinSocket_1x06_P2.54mm_Vertical,J4,1
+"Female socket, 1x06, vertical 2.54 mm / ULN2003 B",,ULN2003 B,PinSocket_1x06_P2.54mm_Vertical,J5,1
+"Male header, 1x03, vertical 2.54 mm / ELBOW A",,ELBOW A,PinHeader_1x03_P2.54mm_Vertical,J6,1
+"Male header, 1x03, vertical 2.54 mm / ELBOW B",,ELBOW B,PinHeader_1x03_P2.54mm_Vertical,J7,1
+"Male header, 1x03, vertical 2.54 mm / Z LIFT",,Z LIFT,PinHeader_1x03_P2.54mm_Vertical,J8,1
+"Male header, 1x02, vertical 2.54 mm / X",,X,PinHeader_1x02_P2.54mm_Vertical,J9,1
+"Male header, 1x02, vertical 2.54 mm / Y",,Y,PinHeader_1x02_P2.54mm_Vertical,J10,1
+"2-way screw terminal, 5.08 mm pitch / LOGIC_5V",TB007-508-02,LOGIC_5V,TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal,J16,1
+"2-way screw terminal, 5.08 mm pitch / MOTOR_5V",TB007-508-02,MOTOR_5V,TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal,J17,1
+"Male header, 1x01, vertical 2.54 mm / PROBE_A",,PROBE_A,PinHeader_1x01_P2.54mm_Vertical,J18,1
+"Male header, 1x01, vertical 2.54 mm / PROBE_B",,PROBE_B,PinHeader_1x01_P2.54mm_Vertical,J19,1
+"Axial resistor, 10.16 mm pitch / R_PA",,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R6,1
+"Axial resistor, 10.16 mm pitch / R_PB",,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R7,1
+"Axial resistor, 10.16 mm pitch / R_PD_A",,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R8,1
+"Axial resistor, 10.16 mm pitch / R_PD_B",,10k,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,R9,1
