@@ -1,11 +1,11 @@
 # Automated PCB Tester
 
-**Team:** Twilight
-**Event:** Hardware Hackathon 4.0
-**Live demo:** https://flying-probe-pcb-tester.vercel.app
-**Demo video:** [Watch the 1–2 minute demo](./video/) *(TODO: add the video file or link)*
+**Team:** Twilight  
+**Event:** Hardware Hackathon 4.0  
+**Live Demo & Simulation:** https://flying-probe-pcb-tester.vercel.app/  
+**Demo Video (YouTube):** https://youtube.com/shorts/0oshMjs4j64  
 
-A low-cost tester for bare circuit boards. It reads the net list from a KiCad 9 design, moves two probes to the test pads, and reports which nets are **connected**, **open** (broken track) or **shorted**. A camera checks that the board is in the right place before any test starts.
+A low-cost tester for bare circuit boards. It reads the net list from a KiCad 9 design, moves two probes to the test pads, and reports which nets are **connected**, **open** (broken track), or **shorted**.
 
 ---
 
@@ -13,19 +13,16 @@ A low-cost tester for bare circuit boards. It reads the net list from a KiCad 9 
 
 | What | Where |
 |---|---|
-| Controller firmware (GLYPH-C5) | [`firmware/controller/`](./firmware/controller/) |
-| Camera firmware (ESP32S-CAM) | [`firmware/camera/`](./firmware/camera/) |
-| FirmGen ESP-IDF project | [`firmware/twilight_28/`](./firmware/twilight_28/) |
+| Controller firmware (`GLYPH-C5`) | [`software/pcb_tester_esp32c5/pcb_tester_esp32c5.ino`](./software/pcb_tester_esp32c5/pcb_tester_esp32c5.ino) |
 | PC net list uploader (Python) | [`software/pcb_tester_corrected.py`](./software/pcb_tester_corrected.py) |
-| Camera alignment checker (Python) | [`software/alignment_check.py`](./software/alignment_check.py) |
-| Controller PCB (KiCad + Gerbers) | [`pcb/controller/`](./pcb/controller/) |
-| Fault test board (KiCad + Gerbers) | [`pcb/test-board-fault/`](./pcb/test-board-fault/) |
-| Laser-cut parts (DXF) | [`cad/flying_probe_3mm_laser.dxf`](./cad/flying_probe_3mm_laser.dxf) |
-| 3D models (STEP) | [`cad/STEP/`](./cad/STEP/) |
-| FirmGen chat export | [`docs/`](./docs/) |
-| FirmGen task list screenshots | [`docs/firmgen_task_list/`](./docs/firmgen_task_list/) |
-| Hardware photos and team photo | [`photos/`](./photos/) |
-| Demo video | [`video/`](./video/) |
+| Controller PCB (KiCad + Gerbers) | [`pcb/Dual-Probe-Controller/`](./pcb/Dual-Probe-Controller/) |
+| Good reference board (KiCad + Gerbers) | [`pcb/smd-probe-led/`](./pcb/smd-probe-led/) |
+| Fault test board (KiCad + Gerbers) | [`pcb/smd-probe-led-fault/`](./pcb/smd-probe-led-fault/) |
+| Laser-cut parts (3 mm DXF / SVG) | [`cad/laser_cut_3mm/flying_probe_3mm_laser.dxf`](./cad/laser_cut_3mm/flying_probe_3mm_laser.dxf) |
+| 3D models & print plate (STEP / STL) | [`cad/3d_models/`](./cad/3d_models/) |
+| FirmGen doc & task list screenshots | [`firmgen/`](./firmgen/) |
+| Hardware photos and team photo | [`media/photos/`](./media/photos/) |
+| Demo & simulation videos | [`media/videos/`](./media/videos/) |
 
 ---
 
@@ -153,33 +150,49 @@ Pins follow `TWILIGHT-Pinout.pdf`.
 
 ---
 
-## 7. Build and run
+## 7. Build, run, and deliverables
 
 **Set up the PC**
-```
-pip install pyserial opencv-python numpy
+```bash
+pip install pyserial
 ```
 Install the Arduino IDE with the ESP32 board package, then install the libraries **Adafruit SSD1306** and **Adafruit GFX**.
 
 **Flash the controller**
-1. Open the [controller sketch](./firmware/controller/).
+1. Open [`software/pcb_tester_esp32c5/pcb_tester_esp32c5.ino`](./software/pcb_tester_esp32c5/pcb_tester_esp32c5.ino).
 2. Tools → USB CDC On Boot → **Enabled**.
 3. Select the ESP32-C5 board and its COM port, then click Upload.
 
-**Flash the camera**
-1. Set the Wi-Fi name, password and laptop IP in the [camera sketch](./firmware/camera/).
-2. Upload it to the ESP32S-CAM.
-
 **Run a test**
 1. Close the Arduino Serial Monitor.
-2. Place both arms at their rest positions by hand. There are no limit switches yet.
-3. Start the controller. The screen shows **WAITING FOR ALIGNMENT**.
-4. Run `python software/alignment_check.py --port COM5`.
-5. Place the board inside the markers and power or reset the camera.
-6. If the screen shows **ALIGNMENT OK**, run [`pcb_tester_corrected.py`](./software/pcb_tester_corrected.py), select the KiCad file and click **Parse PCB and upload**.
-7. The screen shows the nets, then the test runs point by point. Each point shows PASS or FAIL.
+2. Start the controller. The OLED displays `WAITING FOR PCB`.
+3. Run `python software/pcb_tester_corrected.py`, select a KiCad `.kicad_pcb` file (`pcb/smd-probe-led/smd-probe-led.kicad_pcb` or `pcb/smd-probe-led-fault/smd-probe-led-fault.kicad_pcb`), and click **Parse PCB and upload**.
+4. The OLED shows the nets, then scans point by point (`PASS` or `FAIL`).
 
-**Check the camera result:** open `captures/check_*.jpg`. The blue outline should be the four markers, and the yellow outline the board.
+### Demo Video & Live Interactive Simulation
+- **1–2 Min Demo Video (YouTube):** https://youtube.com/shorts/0oshMjs4j64
+- **Uploaded Hardware Video:** [`media/videos/WhatsApp Video 2026-12-19 at 1.31.15 PM.mp4`](./media/videos/WhatsApp%20Video%202026-12-19%20at%201.31.15%20PM.mp4)
+- **Live Interactive Web Simulation:** https://flying-probe-pcb-tester.vercel.app/
+- **3D CAD & Animation Videos:** [`media/videos/flying_probe_product_video.mp4`](./media/videos/flying_probe_product_video.mp4) · [`media/videos/base_zlift_mechanism.mp4`](./media/videos/base_zlift_mechanism.mp4)
+
+### FirmGen Deliverables (`firmgen/`)
+- **FirmGen Documentation / Export:** [`firmgen/Twilight_28_APT.docx`](./firmgen/Twilight_28_APT.docx)
+- **FirmGen Task List & Iteration Screenshots:**
+
+![FirmGen Task List 1](firmgen/firmgen_tasklist_1.jpg)
+![FirmGen Task List 2](firmgen/firmgen_tasklist_2.jpg)
+![FirmGen Task List 3](firmgen/firmgen_tasklist_3.jpg)
+![FirmGen Task List 4](firmgen/firmgen_tasklist_4.jpg)
+
+### Hardware & Team Photos (`media/photos/`)
+**Team Twilight:**
+![Team Twilight](media/photos/team_twilight_group.jpg)
+
+**Prototype & Build Photos:**
+![Prototype 1](media/photos/prototype_1.jpg)
+![Prototype 2](media/photos/prototype_2.jpg)
+![Prototype 3](media/photos/prototype_3.jpg)
+![Prototype 4](media/photos/prototype_4.jpg)
 
 ---
 
@@ -224,13 +237,11 @@ The board is 40 × 30 mm with 1.2 mm holes and 3.0 mm pads.
 
 | Folder | Contents | Link |
 |---|---|---|
-| `firmware/` | Controller sketch, camera sketch, FirmGen ESP-IDF project | [Open](./firmware/) |
-| `software/` | Net list uploader and alignment checker (Python) | [Open](./software/) |
-| `pcb/` | KiCad projects and Gerbers for the controller and fault test board | [Open](./pcb/) |
-| `cad/` | Laser-cut DXF and STEP files | [Open](./cad/) |
-| `docs/` | FirmGen chat export and task list screenshots | [Open](./docs/) |
-| `photos/` | Hardware photos and team photo | [Open](./photos/) |
-| `video/` | Demo video | [Open](./video/) |
+| `software/` | ESP32-C5 firmware (`pcb_tester_esp32c5.ino`) & Python netlist uploader | [Open](./software/) |
+| `pcb/` | KiCad projects and Gerbers for controller, good board, and fault board | [Open](./pcb/) |
+| `cad/` | 3 mm laser-cut DXF/SVG, SolidCraft `.sc`, `.step`, and `.stl` files | [Open](./cad/) |
+| `firmgen/` | FirmGen documentation (`Twilight_28_APT.docx`) & task list screenshots | [Open](./firmgen/) |
+| `media/` | Hardware & team photos, IKEA guides, demo & simulation videos | [Open](./media/) |
 
 ---
 
